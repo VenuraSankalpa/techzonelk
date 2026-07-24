@@ -1,0 +1,77 @@
+/* 1. Google Font එක Import කිරීම (Gaming Look එකට ගැලපෙන 'Outfit' Font එක) */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  html {
+    scroll-behavior: smooth; 
+  }
+  
+  body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #0B0A10;  
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+
+@layer utilities {
+  
+ 
+  .text-gradient {
+    background: linear-gradient(to right, #8b5cf6, #d946ef);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  
+  .glass-panel {
+    background: rgba(22, 22, 30, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+
+  .glow-primary {
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+    transition: all 0.3s ease;
+  }
+  
+  .glow-primary:hover {
+    box-shadow: 0 0 25px rgba(139, 92, 246, 0.7);
+  }
+}
+
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0A10; 
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2d2b3b; 
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b5cf6; 
+}
+
+
+.swal2-popup {
+  background: #16161e !important;
+  color: white !important;
+  border: 1px solid rgba(139, 92, 246, 0.2) !important;
+  border-radius: 1rem !important;
+}
